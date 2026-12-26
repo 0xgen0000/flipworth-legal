@@ -35,15 +35,20 @@ phone.</p>
 <p>When you tap <em>Appraise</em>, the 1–3 photos you took or picked
 (resized and compressed on your phone) are sent over an encrypted HTTPS
 connection to the FlipWorth server, a small service hosted on
-<strong>Cloudflare Workers</strong>. The server forwards them to
-<strong>Google Gemini</strong>, an AI model, which identifies the item and
-estimates its resale value. The answer is returned to your phone.</p>
+<strong>Cloudflare Workers</strong>. The server forwards them to a third-party
+AI model provider — <strong>DeepSeek</strong> (DeepSeek API) or
+<strong>Google Gemini</strong> — which identifies the item and estimates
+its resale value. The answer is returned to your phone.</p>
 <ul>
   <li>We do <strong>not</strong> store your photos on our server, and we do
   not use them for advertising or to build a profile of you.</li>
-  <li>Google processes the photos to produce the answer under the
-  <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms</a> and
-  <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+  <li>The AI provider processes the photos only to produce the answer, under
+  its own terms: DeepSeek
+  (<a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">Privacy Policy</a>;
+  servers may be located in the People's Republic of China) or Google
+  (<a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms</a>,
+  <a href="https://policies.google.com/privacy">Privacy Policy</a>).
+  No account, name, email or device identifier is sent with the photos.</li>
   <li>Please do not photograph people, documents or anything private — the
   app only needs the item, its tag or its label.</li>
 </ul>

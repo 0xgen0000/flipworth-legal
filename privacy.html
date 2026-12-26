@@ -52,13 +52,36 @@ its resale value. The answer is returned to your phone.</p>
   app only needs the item, its tag or its label.</li>
 </ul>
 
+<h2>1b. Barcodes, listings and other text</h2>
+<p>Some features send text instead of, or in addition to, photos: a
+scanned barcode or ISBN, the identified item (title, brand, prices) when
+you ask for a listing, a price check or a daily hunt list, and condition
+notes you type. This text goes to the same AI providers (DeepSeek or
+Google Gemini) only to produce the answer. ISBNs of books are also looked
+up in the public <a href="https://openlibrary.org">Open Library</a>
+catalog (only the ISBN is sent). Photos are never sent to a fallback
+provider that may use them to improve its products.</p>
+
+<h2>1c. Price feedback</h2>
+<p>If you tap "Was this price right?" or mark an item as sold with a
+price, we store an anonymous record (item title, category, estimated and
+actual price, marketplace) for up to 90 days to measure and improve
+accuracy. It contains no photos, no name and no account or device
+identifier.</p>
+
 <h2>2. What stays on your phone</h2>
 <ul>
   <li>your Stash (items you saved, buy cost, platform, status, sold price);</li>
   <li>your appraisal history and small thumbnails of the photos;</li>
   <li>your preferences: categories, selling platforms, fee settings.</li>
 </ul>
-<p>This data never leaves your device. Deleting the app deletes it.</p>
+<p>This data is not sent to our servers. To protect your inventory, a
+compressed copy of your Stash, history and settings (no photos) is synced
+to <strong>your own iCloud account</strong> through Apple's iCloud
+key-value storage, so it can be restored on a new phone or after
+reinstalling. Only you and Apple can access it; turn it off by disabling
+iCloud for HaulWorth in iOS Settings. You can also export a CSV or a
+backup file from Settings. Deleting the app removes the local copy.</p>
 
 <h2>3. Subscriptions (RevenueCat)</h2>
 <p>Payments are processed by <strong>Apple</strong> under Apple's terms; we
@@ -79,6 +102,15 @@ photos, item descriptions you type, or prices you paid. We do not use
 advertising identifiers and we do not track you across other apps or
 websites. PostHog's privacy policy:
 <a href="https://posthog.com/privacy">posthog.com/privacy</a>.</p>
+
+<h2>4b. Crash reports (Firebase Crashlytics)</h2>
+<p>If the app crashes or hits an error, it sends a crash report to
+<strong>Google Firebase Crashlytics</strong> so we can fix it: the error and
+where in the code it happened, the app version, device model, iOS version
+and a random installation ID. Crash reports never include your photos,
+items, prices or any account details. You can turn this off anytime in
+Settings &rarr; "Share crash reports". Google's privacy information:
+<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
 <h2>5. Server logs</h2>
 <p>Like any web service, Cloudflare briefly processes technical data such
